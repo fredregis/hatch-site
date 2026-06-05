@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hatch - Fly Tying Tracker | Support</title>
+    <style>
+        :root {
+            --bg: #1a1a2e;
+            --bg2: #16213e;
+            --card: #1e2a45;
+            --accent: #4ecca3;
+            --accent-dim: #3ba882;
+            --text: #e0e0e0;
+            --text-muted: #8892a4;
+            --border: #2a3a5c;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--bg2), #0f3460);
+            text-align: center;
+            padding: 3rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header .icon {
+            font-size: 4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .header .subtitle {
+            color: var(--accent);
+            font-size: 1.1rem;
+            margin-top: 0.25rem;
+        }
+
+        .header .tagline {
+            color: var(--text-muted);
+            margin-top: 0.75rem;
+            font-size: 0.95rem;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 4rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin: 2.5rem 0 1rem;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        h2:first-child { margin-top: 0; }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .faq-item { margin-bottom: 1.25rem; }
+        .faq-item:last-child { margin-bottom: 0; }
+
+        .faq-item h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.35rem;
+            color: #fff;
+        }
+
+        .faq-item p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .feature {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.25rem;
+            text-align: center;
+        }
+
+        .feature .emoji {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature h3 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .feature p {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .contact-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .contact-card p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-card a {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--bg);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.65rem 1.75rem;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            transition: background 0.2s;
+        }
+
+        .contact-card a:hover { background: var(--accent-dim); }
+
+        .platforms {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .platform {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .platform .emoji { font-size: 1.5rem; display: block; margin-bottom: 0.25rem; }
+
+        .divider {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 2.5rem 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        @media (max-width: 480px) {
+            .header { padding: 2rem 1rem; }
+            .header h1 { font-size: 1.6rem; }
+            .container { padding: 1.5rem 1rem 3rem; }
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="icon">🪶</div>
+    <h1>Hatch</h1>
+    <div class="subtitle">Fly Tying Tracker</div>
+    <div class="tagline">Organize patterns, track materials, tie more flies.</div>
+    <div class="platforms">
+        <div class="platform"><span class="emoji">📱</span>iPhone</div>
+        <div class="platform"><span class="emoji">📱</span>iPad</div>
+        <div class="platform"><span class="emoji">💻</span>Mac</div>
+    </div>
+</div>
+
+<div class="container">
+
+    <h2>Features</h2>
+    <div class="feature-grid">
+        <div class="feature">
+            <div class="emoji">🪰</div>
+            <h3>Pattern Library</h3>
+            <p>Organize dry flies, nymphs, streamers &amp; wets with photos, notes, and tutorial links.</p>
+        </div>
+        <div class="feature">
+            <div class="emoji">📦</div>
+            <h3>Inventory Tracking</h3>
+            <p>Track hooks, thread, dubbing, feathers, and more with low-stock alerts.</p>
+        </div>
+        <div class="feature">
+            <div class="emoji">🛒</div>
+            <h3>Shopping List</h3>
+            <p>Auto-generated list of materials you need, based on your patterns.</p>
+        </div>
+        <div class="feature">
+            <div class="emoji">☁️</div>
+            <h3>iCloud Sync</h3>
+            <p>Seamless sync across iPhone, iPad, and Mac via iCloud.</p>
+        </div>
+        <div class="feature">
+            <div class="emoji">📷</div>
+            <h3>Barcode Scanner</h3>
+            <p>Scan product barcodes to quickly add materials to your inventory.</p>
+        </div>
+        <div class="feature">
+            <div class="emoji">📤</div>
+            <h3>Import &amp; Export</h3>
+            <p>Share your pattern library with other tyers via JSON files.</p>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="card">
+        <div class="faq-item">
+            <h3>How does iCloud sync work?</h3>
+            <p>Hatch automatically syncs your patterns, inventory, and shopping list across all your Apple devices signed into the same iCloud account. Changes appear on other devices within moments. Make sure iCloud is enabled for Hatch in Settings &gt; [Your Name] &gt; iCloud &gt; Apps Using iCloud.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Can I use Hatch without iCloud?</h3>
+            <p>Yes. Your data is stored locally on your device and works fully offline. iCloud sync is automatic when available but not required.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How does the shopping list work?</h3>
+            <p>Hatch looks at the materials required by your fly patterns and compares them to your current inventory. Anything that's low or out of stock automatically appears on your shopping list. When you purchase items, add them to your inventory and the shopping list updates itself.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Can I share patterns with friends?</h3>
+            <p>Yes! Use the export feature to save your patterns as a JSON file, then share it via AirDrop, email, or any file-sharing method. Your friend can import the file into their copy of Hatch.</p>
+        </div>
+        <div class="faq-item">
+            <h3>What does the barcode scanner do?</h3>
+            <p>Point your camera at a product barcode to look up the item name and brand automatically. This makes adding new materials to your inventory quick and easy. The scanner works with most common barcode formats.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Is my data private?</h3>
+            <p>Absolutely. Your data is stored on your device and in your private iCloud container. We do not have access to your patterns, inventory, or any personal information. See our privacy policy below for full details.</p>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <h2>Privacy Policy</h2>
+    <div class="card">
+        <div class="faq-item">
+            <h3>Data Storage</h3>
+            <p>All your data (fly patterns, inventory, photos) is stored locally on your device and optionally synced to your private iCloud container. We never store your data on our servers.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Data Collection</h3>
+            <p>Hatch uses Sentry for anonymous crash reporting to help us fix bugs and improve the app. This includes basic device information and crash logs. No personal data, patterns, or inventory information is ever included in crash reports.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Barcode Lookups</h3>
+            <p>When you scan a barcode, the barcode number is sent to a third-party product database (UPCitemDB) to retrieve the product name. No other information is shared.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Camera &amp; Photos</h3>
+            <p>Hatch requests camera and photo library access only to let you add images to your fly patterns and materials. Photos are stored locally and in your iCloud container. They are never uploaded elsewhere.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Third-Party Services</h3>
+            <p>Hatch uses the following third-party services:<br>
+            &bull; <strong>Apple iCloud / CloudKit</strong> &mdash; for data sync across your devices<br>
+            &bull; <strong>Sentry</strong> &mdash; for anonymous crash reporting<br>
+            &bull; <strong>UPCitemDB</strong> &mdash; for barcode product lookups</p>
+        </div>
+        <div class="faq-item">
+            <h3>Contact</h3>
+            <p>If you have questions about your data or privacy, please reach out using the contact button below.</p>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <h2>Need Help?</h2>
+    <div class="contact-card">
+        <p>Having trouble or have a suggestion? We'd love to hear from you.</p>
+        <a href="mailto:frederic.regis@gmail.com?subject=Hatch%20-%20Support%20Request">Contact Support</a>
+    </div>
+
+</div>
+
+<div class="footer">
+    &copy; 2025 Hatch - Fly Tying Tracker. All rights reserved.<br>
+    <a href="mailto:frederic.regis@gmail.com">frederic.regis@gmail.com</a>
+</div>
+
+</body>
+</html>
